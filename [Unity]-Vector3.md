@@ -12,10 +12,10 @@
 * Vector3.one = Vector3(1, 1, 1)
 * Vector3.zero = Vector3(0, 0, 0)
 
+***
 
 ### Vector3 Magnitude and Normalized
-"'
-float v1 = Vector3.Magnitude(Vector3.forward);
-float v2 = Vector3.Magnitude(Vector3.forward + Vector3.right);
-float v3 = Vector3.Magnitude((Vector3.forward + Vector3.right).normalized);
-'"
+
+    float v1 = Vector3.Magnitude(Vector3.forward);
+    float v2 = Vector3.Magnitude(Vector3.forward + Vector3.right);
+    float v3 = Vector3.Magnitude((Vector3.forward + Vector3.right).normalized);
