@@ -5,3 +5,7 @@
 ### Game Start
 * Mac: COMMAND + P
 * Win: Ctrl + P
+
+### Create Empty Child
+* Mac: SHIFT + OPTION + N
+* Win: Shift + Alt + N
