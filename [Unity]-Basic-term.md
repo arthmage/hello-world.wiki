@@ -3,3 +3,5 @@
 * Vertex
 * Edge
 * Polygon
+* Mesh
+* Texture
